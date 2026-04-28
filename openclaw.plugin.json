@@ -1,0 +1,25 @@
+{
+  "id": "ib-study-session-planner",
+  "name": "IB Study Session Planner",
+  "description": "Generates personalised study session plans for IB Diploma Programme students. Given a subject, level (HL/SL), year (DP1/DP2), and topic, it uses Claude AI to produce a timed session outline, targeted practice questions, and a tutor summary. Covers IB Maths, English, Chemistry, Biology, and Physics.",
+  "version": "1.0.0",
+  "activation": {
+    "onStartup": true
+  },
+  "configSchema": {
+    "type": "object",
+    "required": ["anthropicApiKey"],
+    "additionalProperties": false,
+    "properties": {
+      "anthropicApiKey": {
+        "type": "string"
+      }
+    }
+  },
+  "uiHints": {
+    "anthropicApiKey": {
+      "label": "Anthropic API Key",
+      "placeholder": "sk-ant-..."
+    }
+  }
+}

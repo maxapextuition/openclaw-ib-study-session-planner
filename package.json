@@ -1,0 +1,21 @@
+{
+  "name": "@apextuition/ib-study-session-planner",
+  "version": "1.0.0",
+  "description": "Generates personalised IB Diploma study session plans for students using Claude AI — by Apex Tuition Australia",
+  "type": "module",
+  "openclaw": {
+    "extensions": ["./index.ts"],
+    "runtimeExtensions": ["./dist/index.js"],
+    "compat": {
+      "pluginApi": ">=2026.3.24-beta.2",
+      "minGatewayVersion": "2026.3.24-beta.2"
+    }
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^0.39.0",
+    "@sinclair/typebox": "^0.34.0"
+  },
+  "devDependencies": {
+    "typescript": "^5.4.0"
+  }
+}
